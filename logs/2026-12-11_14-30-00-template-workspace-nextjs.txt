@@ -1,0 +1,9 @@
+TEMPLATE DO WORKSPACE + BASE NEXT.JS
+
+Contexto: levar para este repo o template padrão do workspace tacimix-website, para criar o projeto do site aqui também.
+Causa: n/a (entrega nova).
+Ação: copiados de tacimix-website (HEAD) .claude (skills, agents, prompts), .github, .vscode, .specs, repos/README.md; criados .doninha (esqueleto vazio + STATE.md), docs/{design-system,global}, assets, logs, .gitignore, .vercelignore. Base Next.js em repos/rafael-luthier-website: src do commit inicial do TaciMix (1e3143d, antes de qualquer feature), ferramentas da versão atual (Next 16.4.6, eslint, tsconfig, scripts/check-style.mjs sem a regra R7 do "mix", scripts/browser/shot.mjs). CLAUDE.md e .env.example reescritos sem nada do app TaciMix. Caminhos absolutos /Users/ikaroteste/.../tacimix-website nos agents de SEO trocados por caminho relativo à raiz.
+Resultado: OK
+Arquivos: .claude/, .doninha/, .specs/, .gitignore, .vercelignore, repos/rafael-luthier-website/
+Validação: npm ci, npm run lint, npm run build, npx tsc --noEmit e npm run check:style OK.
+Pontos atenção: não ficou nada de feature do TaciMix (tema, i18n, SEO, GA, telas). theme/colors.css ainda tem os tokens neutros do template, trocar pela identidade do Rafael. index.html da raiz (site atual) intacto; .vercelignore evita publicar .claude/.doninha/.specs/logs/repos junto; ao publicar o Next, definir Root Directory = repos/rafael-luthier-website e tirar "repos" do .vercelignore. Nada foi commitado. Sobra de Tacimix só em .claude/skills/running-react-native (exemplo de comando iOS).

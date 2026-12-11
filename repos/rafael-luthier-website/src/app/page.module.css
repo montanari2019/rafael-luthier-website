@@ -1,0 +1,19 @@
+.page {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  text-align: center;
+}
+
+.title {
+  font-size: var(--font-size-large-title);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: var(--tracking-tight);
+  color: var(--label);
+}
+
+.lead {
+  margin-top: var(--space-2);
+  font-size: var(--font-size-body);
+  color: var(--label-2);
+}

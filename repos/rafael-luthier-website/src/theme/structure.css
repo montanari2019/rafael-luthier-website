@@ -1,0 +1,62 @@
+/*
+  Tokens estruturais (iguais nos dois temas): espaço, raio, tipografia,
+  movimento e layout. Nenhum valor literal de medida fora deste arquivo
+  quando existir token equivalente.
+*/
+
+:root {
+  /* Espaço */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  /* Raio */
+  --radius-tag: 6px;
+  --radius-strip: 12px;
+  --radius-field: 14px;
+  --radius-tile: 16px;
+  --radius-card: 26px;
+  --radius-sheet: 38px;
+  --radius-full: 999px;
+
+  /* Tipografia */
+  --font-apple: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Inter",
+    system-ui, "Segoe UI", Roboto, sans-serif;
+  --font-size-footnote: 13px;
+  --font-size-subhead: 15px;
+  --font-size-body: 17px;
+  --font-size-title-2: 22px;
+  --font-size-title-1: 28px;
+  --font-size-large-title: 34px;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --line-height-base: 1.4;
+  --tracking-tight: -0.02em;
+  --tracking-tighter: -0.025em;
+
+  /* Movimento */
+  --duration-fast: 120ms;
+  --duration-base: 220ms;
+  --duration-slow: 520ms;
+  --ease-spring: cubic-bezier(0.34, 1.5, 0.64, 1);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Layout */
+  --wrap: 1200px;
+  --gutter: var(--space-4);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 1ms;
+    --duration-base: 1ms;
+    --duration-slow: 1ms;
+  }
+}
