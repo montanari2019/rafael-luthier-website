@@ -1,138 +1,148 @@
 /*
-  Tokens de cor (claro/escuro) — fonte da verdade do visual.
-  Valores provisórios do template: trocar pela identidade em docs/.
+  Tokens de cor — fonte da verdade do visual (identidade Rafael Oliveira Luthier).
+  A marca vive no escuro: o escuro é o padrão e o claro só entra quando a pessoa escolhe
+  (`data-theme="light"` no <html>, gravado por ThemeSwitch).
   Regra: nenhuma cor literal fora deste arquivo. Use sempre var(--token).
 */
 
 :root {
-  color-scheme: light dark;
+  color-scheme: dark;
 
-  /* Cores de marca/estado */
-  --accent: #0088ff;
-  --red: #ff383c;
-  --green: #34c759;
-  --yellow: #ffcc00;
-  --orange: #ff8d28;
-  --pink: #ff2d55;
-  --cyan: #00c0e8;
-  --purple: #cb30e0;
-  --indigo: #6155f5;
-  --blue-mca: #3b7de8;
+  /* Paleta da marca */
+  --orange: #f7941d;
+  --orange-mid: #f58a1a;
+  --orange-burnt: #e2620f;
+  --black: #0d0d0d;
+  --graphite: #1e1e1e;
+  --amber: #8b5a2b;
+  --white: #ffffff;
+  --danger: #ff4245;
+
+  /* Fundos e superfícies */
+  --bg: var(--black);
+  --bg-2: #161616;
+  --surface: var(--graphite);
+  --surface-2: #262626;
 
   /* Texto */
-  --label: #000000;
-  --label-2: rgba(60, 60, 67, 0.6);
-  --label-3: rgba(60, 60, 67, 0.3);
-  --label-4: rgba(60, 60, 67, 0.18);
-  --on-color: #ffffff;
+  --label: var(--white);
+  --label-2: rgba(255, 255, 255, 0.72);
+  --label-3: rgba(255, 255, 255, 0.4);
 
-  /* Fundos */
-  --bg: #f2f2f7;
-  --bg-2: #ffffff;
-  --bg-3: #f2f2f7;
-  --sheet-row: #ffffff;
+  /* Destaque */
+  --accent: var(--orange);
+  --accent-strong: #ffa640;
+  --accent-ink: var(--orange);
+  --on-accent: var(--black);
+  --on-accent-fill: rgba(13, 13, 13, 0.16);
 
   /* Preenchimentos e divisórias */
-  --fill: rgba(120, 120, 128, 0.2);
-  --fill-2: rgba(120, 120, 128, 0.16);
-  --fill-3: rgba(118, 118, 128, 0.12);
-  --fill-4: rgba(116, 116, 128, 0.08);
-  --separator: rgba(60, 60, 67, 0.29);
-  --hairline: rgba(60, 60, 67, 0.14);
+  --hairline: rgba(255, 255, 255, 0.1);
+  --fill: rgba(255, 255, 255, 0.1);
+  --fill-2: rgba(255, 255, 255, 0.05);
 
-  /* Vidro */
-  --glass-tint: rgba(255, 255, 255, 0.55);
-  --glass-border: rgba(255, 255, 255, 0.75);
-  --glass-shadow: 0 8px 28px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
-  --knob-shadow: 0 0.5px 4px rgba(0, 0, 0, 0.12), 0 6px 13px rgba(0, 0, 0, 0.14);
-}
-
-/* Escuro automático (sistema), a menos que o usuário force o claro. */
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --accent: #0091ff;
-    --red: #ff4245;
-    --green: #30d158;
-    --yellow: #ffd600;
-    --orange: #ff9230;
-    --pink: #ff375f;
-    --cyan: #3cd3fe;
-    --purple: #db34f2;
-    --indigo: #6d7cff;
-
-    --label: #ffffff;
-    --label-2: rgba(235, 235, 245, 0.6);
-    --label-3: rgba(235, 235, 245, 0.3);
-    --label-4: rgba(235, 235, 245, 0.16);
-
-    --bg: #000000;
-    --bg-2: #1c1c1e;
-    --bg-3: #2c2c2e;
-    --sheet-row: #2c2c2e;
-
-    --fill: rgba(120, 120, 128, 0.36);
-    --fill-2: rgba(120, 120, 128, 0.32);
-    --fill-3: rgba(118, 118, 128, 0.24);
-    --fill-4: rgba(118, 118, 128, 0.18);
-    --separator: rgba(84, 84, 88, 0.6);
-    --hairline: rgba(84, 84, 88, 0.45);
-
-    --glass-tint: rgba(58, 58, 62, 0.42);
-    --glass-border: rgba(255, 255, 255, 0.18);
-    --glass-shadow: 0 8px 28px rgba(0, 0, 0, 0.5);
-    --knob-shadow: 0 0.5px 4px rgba(0, 0, 0, 0.4), 0 6px 13px rgba(0, 0, 0, 0.45);
-  }
-}
-
-/* Escuro forçado pelo usuário (data-theme="dark" no <html>). */
-:root[data-theme="dark"] {
-  --accent: #0091ff;
-  --red: #ff4245;
-  --green: #30d158;
-  --yellow: #ffd600;
-  --orange: #ff9230;
-  --pink: #ff375f;
-  --cyan: #3cd3fe;
-  --purple: #db34f2;
-  --indigo: #6d7cff;
-
-  --label: #ffffff;
-  --label-2: rgba(235, 235, 245, 0.6);
-  --label-3: rgba(235, 235, 245, 0.3);
-  --label-4: rgba(235, 235, 245, 0.16);
-
-  --bg: #000000;
-  --bg-2: #1c1c1e;
-  --bg-3: #2c2c2e;
-  --sheet-row: #2c2c2e;
-
-  --fill: rgba(120, 120, 128, 0.36);
-  --fill-2: rgba(120, 120, 128, 0.32);
-  --fill-3: rgba(118, 118, 128, 0.24);
-  --fill-4: rgba(118, 118, 128, 0.18);
-  --separator: rgba(84, 84, 88, 0.6);
-  --hairline: rgba(84, 84, 88, 0.45);
-
-  --glass-tint: rgba(58, 58, 62, 0.42);
+  /* Vidro (cápsula de navegação e botão sobre cor) */
+  --glass-tint: rgba(30, 30, 30, 0.5);
   --glass-border: rgba(255, 255, 255, 0.18);
-  --glass-shadow: 0 8px 28px rgba(0, 0, 0, 0.5);
-  --knob-shadow: 0 0.5px 4px rgba(0, 0, 0, 0.4), 0 6px 13px rgba(0, 0, 0, 0.45);
+  --glass-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 0 1px 2px rgba(0, 0, 0, 0.4);
+  --glass-sheen-strong: rgba(255, 255, 255, 0.3);
+  --glass-sheen-soft: rgba(255, 255, 255, 0.1);
+  --glass-on-color-tint: rgba(13, 13, 13, 0.14);
+  --glass-on-color-tint-hover: rgba(13, 13, 13, 0.24);
+  --glass-on-color-edge: rgba(255, 255, 255, 0.55);
+  --glass-on-color-line: rgba(13, 13, 13, 0.18);
+
+  /* Efeitos (iguais nos dois temas) */
+  --scrim: rgba(0, 0, 0, 0.35);
+  --mask-opaque: #000000;
+  --shine: rgba(255, 255, 255, 0.5);
+  --shine-soft: rgba(255, 255, 255, 0.12);
+  --shadow-knob: 0 1px 4px rgba(0, 0, 0, 0.2);
+  --shadow-lift-dark: 0 18px 34px -14px rgba(0, 0, 0, 0.6);
+  --shadow-disc: 0 30px 60px -24px rgba(0, 0, 0, 0.7);
+  --shadow-headstock: drop-shadow(0 30px 40px rgba(0, 0, 0, 0.55));
+
+  /*
+    Ilustrações (iguais nos dois temas) — vista lateral da regulagem e a "mão" do violão.
+    Usadas em fill/stroke/stop-color dos SVGs via var(--art-*).
+  */
+  --art-string: #d9dbdf;
+  --art-fret: #c9ccd1;
+  --art-nut: #e9e2d2;
+  --art-bridge: #2b1a10;
+  --art-fretboard: #24160d;
+  --art-neck-1: #a06a36;
+  --art-neck-2: #5e3a1a;
+  --art-top-1: #c9955a;
+  --art-top-2: #8b5a2b;
+  --art-crack: #e8e2d6;
+
+  --art-head-1: #1a0f09;
+  --art-head-2: #2e1c12;
+  --art-head-3: #3a2417;
+  --art-head-4: #25160d;
+  --art-head-5: #140b06;
+  --art-head-edge: #0a0604;
+  --art-board-1: #1c110b;
+  --art-board-2: #2c1b12;
+  --art-board-3: #1a100a;
+  --art-board-edge: #e6ded0;
+  --art-side-1: #6e4a2a;
+  --art-side-2: #3e2614;
+  --art-metal-1: #f2f3f5;
+  --art-metal-2: #a9acb2;
+  --art-metal-3: #6e7178;
+  --art-knob-1: #fafbfc;
+  --art-knob-2: #c9ccd1;
+  --art-knob-3: #8e9198;
+  --art-knob-4: #d5d7db;
+  --art-knob-edge: #55585e;
+  --art-bush-1: #ffffff;
+  --art-bush-2: #c3c6cb;
+  --art-bush-3: #6b6e74;
+  --art-bush-edge: #4a4d52;
+  --art-bush-ring: #8d9096;
+  --art-pin-1: #e8e9ec;
+  --art-pin-2: #7a7d83;
+  --art-bronze-1: #e3c79a;
+  --art-bronze-2: #a9875a;
+  --art-steel: #d7d9dd;
+  --art-fret-1: #f4f5f7;
+  --art-fret-2: #a4a7ad;
+  --art-fret-3: #5f6268;
+  --art-pearl-1: #ffffff;
+  --art-pearl-2: #e4ded2;
+  --art-pearl-3: #b9b1a2;
+  --art-nut-bar: #efe9dc;
+  --art-nut-bar-edge: #bdb4a3;
 }
 
+/* Tema claro: só quando a pessoa escolhe. */
 :root[data-theme="light"] {
   color-scheme: light;
+
+  --bg: #f4f2ef;
+  --bg-2: #eae6e0;
+  --surface: #ffffff;
+  --surface-2: #f7f5f2;
+
+  --label: #141414;
+  --label-2: rgba(20, 20, 20, 0.7);
+  --label-3: rgba(20, 20, 20, 0.42);
+
+  --accent-ink: #b04a00;
+
+  --hairline: rgba(20, 20, 20, 0.12);
+  --fill: rgba(20, 20, 20, 0.08);
+  --fill-2: rgba(20, 20, 20, 0.04);
+
+  --glass-tint: rgba(255, 255, 255, 0.6);
+  --glass-border: rgba(255, 255, 255, 0.9);
+  --glass-shadow: 0 10px 30px rgba(60, 40, 20, 0.14), 0 1px 2px rgba(60, 40, 20, 0.1);
 }
 
-:root[data-theme="dark"] {
-  color-scheme: dark;
-}
-
-/* Aumentar contraste (prefers-contrast: more). */
 @media (prefers-contrast: more) {
   :root {
-    --accent: #1e6ef4;
-    --red: #e9152d;
-    --green: #008932;
-    --hairline: var(--separator);
+    --label-2: var(--label);
   }
 }

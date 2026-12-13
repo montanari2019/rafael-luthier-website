@@ -1,0 +1,47 @@
+.switch {
+  display: inline-flex;
+  gap: 2px;
+  padding: 3px;
+  border-radius: var(--radius-full);
+  background: var(--fill-2);
+}
+
+.option {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 30px;
+  border-radius: var(--radius-full);
+  color: var(--label-2);
+  cursor: pointer;
+  transition:
+    background-color var(--duration-fast),
+    color var(--duration-fast),
+    transform 0.4s var(--ease-spring);
+}
+
+.option:hover {
+  transform: scale(1.12);
+}
+
+.option svg {
+  width: 17px;
+  height: 17px;
+}
+
+.input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.option:has(.input:checked) {
+  background: var(--surface);
+  color: var(--accent-ink);
+  box-shadow: var(--shadow-knob);
+}
+
+.option:has(.input:focus-visible) {
+  outline: 3px solid color-mix(in srgb, var(--accent) 70%, transparent);
+}

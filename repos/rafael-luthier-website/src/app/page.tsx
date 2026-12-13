@@ -1,14 +1,5 @@
-import { Container } from '~/components';
-
-import styles from './page.module.css';
+import LandingPage from '~/features/landing/pages/LandingPage';
 
 export default function HomePage() {
-  return (
-    <main className={styles.page}>
-      <Container wrap>
-        <h1 className={styles.title}>Rafael Oliveira · Luthier</h1>
-        <p className={styles.lead}>Base do website pronta.</p>
-      </Container>
-    </main>
-  );
+  return <LandingPage />;
 }

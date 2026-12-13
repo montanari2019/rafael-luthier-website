@@ -1,0 +1,10 @@
+.eyebrow {
+  display: block;
+  margin-bottom: 10px;
+  font-family: var(--font-script);
+  font-size: var(--font-size-eyebrow);
+  font-weight: var(--font-weight-regular);
+  line-height: 1;
+  text-transform: none;
+  color: var(--accent-ink);
+}

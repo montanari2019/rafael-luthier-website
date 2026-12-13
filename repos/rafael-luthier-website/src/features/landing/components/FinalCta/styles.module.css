@@ -1,0 +1,59 @@
+.cta {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  margin-top: clamp(40px, 6vw, 80px);
+  padding: clamp(72px, 10vw, 140px) var(--gutter);
+  text-align: center;
+  background: linear-gradient(160deg, var(--orange) 0%, var(--orange-mid) 55%, var(--orange-burnt) 100%);
+  color: var(--black);
+}
+
+.stripes {
+  position: absolute;
+  inset: auto -5% -8% -5%;
+  z-index: -1;
+  height: 58%;
+  opacity: 0.13;
+  background: repeating-linear-gradient(180deg, var(--black) 0 10px, transparent 10px 30px);
+  -webkit-mask-image: linear-gradient(transparent, var(--mask-opaque) 70%);
+  mask-image: linear-gradient(transparent, var(--mask-opaque) 70%);
+}
+
+.script {
+  font-family: var(--font-script);
+  font-size: clamp(40px, 5.4vw, 72px);
+  line-height: 1;
+}
+
+.title {
+  max-width: 880px;
+  margin: 14px auto 20px;
+  font-family: var(--font-display);
+  font-size: clamp(40px, 5.6vw, 80px);
+  font-weight: var(--font-weight-regular);
+  line-height: 0.98;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+.text {
+  max-width: 520px;
+  margin: 0 auto 34px;
+  font-size: 18px;
+  font-weight: var(--font-weight-medium);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-3);
+}
+
+.sign {
+  margin-top: 36px;
+  font-size: 14px;
+  font-weight: var(--font-weight-semibold);
+  opacity: 0.8;
+}

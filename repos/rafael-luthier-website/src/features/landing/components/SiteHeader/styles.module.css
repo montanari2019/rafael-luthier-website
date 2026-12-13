@@ -1,0 +1,51 @@
+.top {
+  position: absolute;
+  top: calc(22px + var(--safe-top));
+  left: 0;
+  right: 0;
+  z-index: 30;
+}
+
+/* scroll edge: aparece conforme a página rola */
+.edge {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 40;
+  height: calc(100px + var(--safe-top));
+  pointer-events: none;
+  opacity: 0;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  background: linear-gradient(var(--bg) 0%, color-mix(in srgb, var(--bg) 55%, transparent) 55%, transparent 100%);
+  -webkit-mask-image: linear-gradient(var(--mask-opaque) 45%, transparent);
+  mask-image: linear-gradient(var(--mask-opaque) 45%, transparent);
+}
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .edge {
+      animation: show-edge linear both;
+      animation-timeline: scroll(root);
+      animation-range: 0 90px;
+    }
+
+    @keyframes show-edge {
+      to {
+        opacity: 1;
+      }
+    }
+  }
+}
+
+@media (max-width: 900px) {
+  .edge {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .edge {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}

@@ -1,0 +1,9 @@
+LANDING PAGE NEXT.JS (TRANSPILAÇÃO DO PROTÓTIPO)
+
+Contexto: transpilar docs/prototipo/rafael-prototipo.html (HTML+CSS puro, sem JS) para Next.js em repos/rafael-luthier-website, responsivo, ícones vetoriais e favicon.
+Causa: n/a (entrega nova).
+Ação: removido o que era burocracia da base (pastas vazias config/hooks/http/layouts/providers/services/shared/storage, Environment.ts, .env.example). Tokens da marca em theme/colors.css e structure.css (escuro padrão, claro por data-theme). Componentes genéricos em src/components (Icon, Pick, Button, Glass, Heading, Eyebrow, Lead, Accent, Reveal, Section, SectionHead, Brand, ThemeSwitch, SkipLink) e a landing em src/features/landing (content.ts, Hero, TuningScene, ServiceTicker, Diagnostic, Instruments, Steps, Repair, HeadstockScene, Faq, FinalCta, Footer, Navigation, SiteHeader). Clientes só onde há estado: Navigation, ThemeSwitch, Diagnostic. Fontes via next/font (Anton, Montserrat, Kaushan Script). Menu :target virou botão com aria-expanded + Esc + inert; diagnóstico :has/ids virou estado React. Logo extraído do data URI para src/assets (webp). Favicon: favicon.ico (16/32/48), icon.png 512 e apple-icon.png 180, recorte da palheta com o R.
+Resultado: OK
+Arquivos: repos/rafael-luthier-website/{src,CLAUDE.md,README.md}
+Validação: tsc, eslint, check:style e next build OK. Chrome headless em 320/360/390/600/768/820/1024/1100/1440/1920: sem overflow horizontal e sem erro de console; menu, diagnóstico e tema claro testados em 390.
+Pontos atenção: contatos (WhatsApp/endereço) vêm do Instagram, confirmar com o cliente. Reveal/cápsula/scroll-edge usam CSS scroll-driven (sem suporte, o conteúdo aparece estático). index.html da raiz intacto; para publicar o Next, Root Directory = repos/rafael-luthier-website e tirar "repos" do .vercelignore. Nada foi commitado.

@@ -1,0 +1,17 @@
+.heading {
+  font-family: var(--font-display);
+  font-weight: var(--font-weight-regular);
+  letter-spacing: 0.005em;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+.display {
+  font-size: var(--font-size-display);
+  line-height: 1;
+}
+
+.h2 {
+  font-size: var(--font-size-h2);
+  line-height: 0.98;
+}

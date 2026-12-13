@@ -1,0 +1,6 @@
+.lead {
+  max-width: 58ch;
+  font-size: var(--font-size-lead);
+  line-height: var(--line-height-base);
+  color: var(--label-2);
+}

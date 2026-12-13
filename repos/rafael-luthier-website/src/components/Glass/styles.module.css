@@ -1,0 +1,58 @@
+/* Liquid glass: usado só na cápsula de navegação e em um botão sobre cor. */
+.glass {
+  position: relative;
+  isolation: isolate;
+  background: var(--glass-tint);
+  -webkit-backdrop-filter: blur(20px) saturate(170%);
+  backdrop-filter: blur(20px) saturate(170%);
+  box-shadow:
+    var(--glass-shadow),
+    inset 0 1px 0 var(--glass-border),
+    inset 0 0 0 0.5px var(--hairline);
+}
+
+.glass::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  pointer-events: none;
+  background: linear-gradient(
+    140deg,
+    var(--glass-sheen-strong) 0%,
+    transparent 42%,
+    transparent 66%,
+    var(--glass-sheen-soft) 100%
+  );
+  mix-blend-mode: overlay;
+}
+
+.onColor {
+  --glass-tint: var(--glass-on-color-tint);
+  color: var(--black);
+  box-shadow:
+    inset 0 1px 0 var(--glass-on-color-edge),
+    inset 0 0 0 0.5px var(--glass-on-color-line);
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .glass {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    background: var(--surface);
+  }
+}
+
+@media (prefers-contrast: more) {
+  .glass {
+    background: var(--surface);
+    box-shadow: inset 0 0 0 1.5px var(--label);
+  }
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .glass {
+    background: color-mix(in srgb, var(--surface) 94%, transparent);
+  }
+}

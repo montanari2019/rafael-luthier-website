@@ -1,0 +1,107 @@
+.list {
+  border-top: 1px solid var(--hairline);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, 0.9fr);
+  gap: var(--space-5);
+  align-items: center;
+  padding: clamp(18px, 2.4vw, 28px) 0;
+  border-bottom: 1px solid var(--hairline);
+  transition: padding var(--duration-slow) var(--ease-spring);
+}
+
+.row:hover {
+  padding-left: 14px;
+}
+
+.name {
+  font-family: var(--font-display);
+  font-size: clamp(36px, 4.6vw, 64px);
+  line-height: 1;
+  text-transform: uppercase;
+  transition: color 0.25s;
+}
+
+.row:hover .name {
+  color: var(--accent-ink);
+}
+
+/* as cordas do instrumento, desenhadas com gradientes */
+.strings {
+  --line: var(--label-3);
+  --count: 6;
+  height: clamp(36px, 4vw, 52px);
+  transform-origin: left center;
+  background-image: linear-gradient(
+    transparent calc(50% - 0.8px),
+    var(--line) 0 calc(50% + 0.8px),
+    transparent 0
+  );
+  background-size: 100% calc(100% / var(--count));
+  transition: filter var(--duration-base);
+}
+
+.strings[data-strings="4"] {
+  --count: 4;
+}
+
+.strings[data-strings="pairs"] {
+  --count: 5;
+  background-image: linear-gradient(
+    transparent calc(32% - 0.7px),
+    var(--line) 0 calc(32% + 0.7px),
+    transparent 0 calc(68% - 0.7px),
+    var(--line) 0 calc(68% + 0.7px),
+    transparent 0
+  );
+}
+
+.row:hover .strings {
+  --line: var(--accent);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .row:hover .strings {
+    animation: strum 0.9s cubic-bezier(0.2, 0.6, 0.3, 1);
+  }
+}
+
+@keyframes strum {
+  0%, 100% { transform: none; }
+  15% { transform: skewY(-1.2deg) translateY(-2px); }
+  35% { transform: skewY(1deg) translateY(2px); }
+  55% { transform: skewY(-0.5deg); }
+  75% { transform: skewY(0.3deg); }
+}
+
+.info {
+  font-size: var(--font-size-small);
+  color: var(--label-2);
+}
+
+.info b {
+  display: block;
+  margin-bottom: 2px;
+  font-size: 14px;
+  font-weight: var(--font-weight-bold);
+  color: var(--label);
+}
+
+.brands {
+  margin-top: 26px;
+  font-size: var(--font-size-small);
+  color: var(--label-2);
+}
+
+@media (max-width: 900px) {
+  .row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 20px;
+  }
+
+  .info {
+    grid-column: 1 / -1;
+  }
+}
