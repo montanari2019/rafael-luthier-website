@@ -90,6 +90,8 @@
 }
 
 .brands {
+  text-align: justify;
+  hyphens: auto;
   margin-top: 26px;
   font-size: var(--font-size-small);
   color: var(--label-2);

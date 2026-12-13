@@ -5,6 +5,7 @@ Causa: botões/chips com largura do conteúdo (desalinhados); cordas ao lado do 
 Ação: rodapé agora só "Desenvolvido por Ikaro Montanari."; em <=560px botões do Hero, FinalCta, "Pedir avaliação" e chips do Diagnostic ocupam a largura toda (coluna, mesma largura); Instruments empilha título > cordas > descrição; Steps põe palheta e título na mesma linha (texto alinhado sob o título).
 Título do Hero: frase encurtada para "Seu instrumento pronto pra tocar." e --font-size-display reduzido (clamp 44px/6.4vw/90px) para fechar em 2 linhas no desktop.
 Rodapé: contato do desenvolvedor (WhatsApp e Instagram, DEVELOPER em content.ts), um item por linha. Hero: grid com min-height 100svh - topo, o card de afinação só aparece depois da primeira rolagem (top do card = altura da viewport em 1440x900, 1280x720, 1920x1080, 820x1180).
+Textos: parágrafos corridos (Lead, notas, descrições, FAQ, passos, rodapé, legenda da afinação) justificados com hyphens: auto (html lang pt-BR). Botão do Hero: "Pedir orçamento".
 Resultado: OK
 Arquivos: repos/rafael-luthier-website/src/features/landing/components/{Footer,Hero,Diagnostic,Instruments,Steps,FinalCta}
 Validação: tsc, eslint e check:style OK; medido em 390px (botões 350px, chips 343px, sem overflow horizontal) e screenshots de Instruments e Steps conferidos.

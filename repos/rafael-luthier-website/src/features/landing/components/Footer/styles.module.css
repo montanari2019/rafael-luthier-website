@@ -10,6 +10,8 @@
 
 .grid p,
 .grid li {
+  text-align: justify;
+  hyphens: auto;
   font-size: var(--font-size-small);
   color: var(--label-2);
 }

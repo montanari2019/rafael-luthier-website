@@ -150,6 +150,8 @@
 }
 
 .caption {
+  text-align: justify;
+  hyphens: auto;
   max-width: 80ch;
   margin-top: 14px;
   font-size: 13.5px;

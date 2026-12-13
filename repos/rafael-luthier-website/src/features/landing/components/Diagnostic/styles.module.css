@@ -92,6 +92,8 @@
 }
 
 .note {
+  text-align: justify;
+  hyphens: auto;
   max-width: 46ch;
   margin-top: 22px;
   font-size: 14px;
@@ -150,6 +152,8 @@
 }
 
 .serviceText {
+  text-align: justify;
+  hyphens: auto;
   margin-top: var(--space-1);
   font-size: var(--font-size-small);
   line-height: 1.55;
@@ -199,6 +203,8 @@
 }
 
 .status p {
+  text-align: justify;
+  hyphens: auto;
   font-size: var(--font-size-small);
   color: var(--label-2);
 }
