@@ -31,7 +31,7 @@
   --font-size-body: 17px;
   --font-size-small: 15px;
   --font-size-caption: 13px;
-  --font-size-display: clamp(44px, 7.4vw, 108px);
+  --font-size-display: clamp(44px, 6.4vw, 90px);
   --font-size-h2: clamp(42px, 5.8vw, 82px);
   --font-size-lead: clamp(17px, 1.4vw, 19.5px);
   --font-size-eyebrow: clamp(28px, 3vw, 38px);

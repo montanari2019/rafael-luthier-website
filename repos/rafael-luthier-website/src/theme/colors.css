@@ -62,6 +62,15 @@
   --shadow-disc: 0 30px 60px -24px rgba(0, 0, 0, 0.7);
   --shadow-headstock: drop-shadow(0 30px 40px rgba(0, 0, 0, 0.55));
 
+  /* Logo (iguais nos dois temas): cores da arte original */
+  --logo-rim: #000000;
+  --logo-ground: #030303;
+  --logo-grain-1: #0b0b0b;
+  --logo-grain-2: #121212;
+  --logo-grain-3: #212121;
+  --logo-orange: #f68908;
+  --logo-white: #f8f8f8;
+
   /*
     Ilustrações (iguais nos dois temas) — vista lateral da regulagem e a "mão" do violão.
     Usadas em fill/stroke/stop-color dos SVGs via var(--art-*).

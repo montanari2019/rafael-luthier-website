@@ -1,11 +1,18 @@
 .hero {
+  --hero-top: clamp(130px, 12vw, 165px);
+  --hero-bottom: clamp(40px, 6vw, 80px);
+
   position: relative;
-  padding: clamp(130px, 12vw, 165px) 0 0;
+  padding: var(--hero-top) 0 0;
   overflow: clip;
 }
 
+/* a primeira tela é só o Hero: o card de afinação entra depois da primeira rolagem */
 .grid {
   display: grid;
+  min-height: calc(100svh - var(--hero-top));
+  padding-bottom: var(--hero-bottom);
+  box-sizing: border-box;
   grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
   gap: clamp(24px, 4vw, 60px);
   align-items: center;
@@ -37,7 +44,7 @@
 }
 
 .tuning {
-  margin-top: clamp(56px, 7vw, 90px);
+  margin-top: 0;
 }
 
 .disc {
@@ -118,5 +125,16 @@
     order: -1;
     width: min(300px, 78%);
     margin-top: -10px;
+  }
+}
+
+@media (max-width: 560px) {
+  .actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .actions > a {
+    width: 100%;
   }
 }

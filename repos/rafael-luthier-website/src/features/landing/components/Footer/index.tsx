@@ -1,6 +1,6 @@
 import { Brand, Container } from '~/components';
 
-import { CONTACT } from '../../content';
+import { CONTACT, DEVELOPER } from '../../content';
 
 import styles from './styles.module.css';
 
@@ -39,7 +39,19 @@ export default function Footer() {
             </ul>
           </div>
         </div>
-        <p className={styles.legal}>Rafael Oliveira Luthier. Protótipo de site por Ikaro Montanari.</p>
+        <ul className={styles.legal}>
+          <li>Desenvolvido por {DEVELOPER.name}</li>
+          <li>
+            <a href={DEVELOPER.whatsappUrl} target="_blank" rel="noopener">
+              {DEVELOPER.whatsappLabel}
+            </a>
+          </li>
+          <li>
+            <a href={DEVELOPER.instagramUrl} target="_blank" rel="noopener">
+              {DEVELOPER.instagramHandle}
+            </a>
+          </li>
+        </ul>
       </Container>
     </footer>
   );

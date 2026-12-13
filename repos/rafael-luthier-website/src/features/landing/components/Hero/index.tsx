@@ -1,7 +1,4 @@
-import Image from 'next/image';
-
-import logo from '~/assets/logo.webp';
-import { Accent, Button, Container, Eyebrow, Heading, Icon, Lead } from '~/components';
+import { Accent, Button, Container, Eyebrow, Heading, Icon, Lead, Logo } from '~/components';
 import classNames from '~/utils/classNames';
 
 import { CONTACT } from '../../content';
@@ -18,7 +15,7 @@ export default function Hero() {
         <div>
           <Eyebrow className={styles.enter}>Luthier em Vilhena/RO</Eyebrow>
           <Heading as="h1" size="display" className={classNames(styles.title, styles.enter, styles.delay1)}>
-            Seu instrumento confortável e <Accent>pronto pra tocar.</Accent>
+            Seu instrumento <Accent>pronto pra tocar.</Accent>
           </Heading>
           <Lead className={classNames(styles.enter, styles.delay2)}>
             Regulagem, elétrica, colagens e manutenção de violões, guitarras, contrabaixos e violas caipira. Cada
@@ -26,7 +23,7 @@ export default function Hero() {
           </Lead>
           <div className={classNames(styles.actions, styles.enter, styles.delay3)}>
             <Button href={CONTACT.whatsappUrl} size="lg" icon="chat" data-testid="hero-whatsapp">
-              Pedir orçamento no WhatsApp
+              Pedir orçamento
             </Button>
             <Button href="#diagnostico" size="lg" variant="plain" data-testid="hero-services">
               Ver serviços
@@ -50,7 +47,7 @@ export default function Hero() {
               </text>
             </g>
           </svg>
-          <Image className={styles.logo} src={logo} alt="" width={480} height={480} sizes="352px" priority />
+          <Logo className={styles.logo} />
         </div>
       </Container>
 

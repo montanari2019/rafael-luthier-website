@@ -1,0 +1,9 @@
+LOGO VETORIAL (SVG INLINE)
+
+Contexto: a logo era um raster de 480px (logo.webp/logo-mark.webp) e perdia nitidez em telas grandes/retina.
+Causa: arte original só existe em raster; sem vetor.
+Ação: vetorizada em SVG (viewBox 480): anel e disco como círculos; palheta com contorno suavizado (casco convexo) + "R" e listras em preto recortados pelo contorno; texto "Rafael Oliveira" e script "Luthier" em curvas Bézier; linhas finas ao lado de "Luthier" como retângulos; foto de fundo (bancada/formões) em 3 níveis de cinza. Novo componente src/components/Logo (art.ts com os contornos, LogoSprite no layout definindo o símbolo uma única vez, Logo usa <use>). Cores em tokens --logo-* (theme/colors.css). Hero e Brand (cabeçalho/rodapé) passaram a usar o Logo.
+Resultado: OK
+Arquivos: repos/rafael-luthier-website/src/components/Logo/{index.tsx,art.ts,styles.module.css}, theme/colors.css, app/layout.tsx, components/Brand, features/landing/components/Hero
+Validação: tsc, eslint e check:style OK; diferença média vs original ~7/255 (só nas bordas); conferido no Chrome headless em 1440 e 390 (DPR 2).
+Pontos atenção: contornos vêm de vetorização (potrace) do raster, então detalhes seguem o original mas não são o arquivo vetorial de origem; se o Rafael tiver o SVG/AI da logo, vale trocar art.ts por ele. logo.webp/logo-mark.webp ficam sem uso (favicon segue raster). Nada foi commitado.

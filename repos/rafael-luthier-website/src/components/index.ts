@@ -14,6 +14,8 @@ export { default as Icon } from './Icon';
 export type { IconNameType, IconPropsType } from './Icon';
 export { default as Lead } from './Lead';
 export type { LeadPropsType } from './Lead';
+export { default as Logo, LogoSprite } from './Logo';
+export type { LogoPropsType } from './Logo';
 export { default as Pick } from './Pick';
 export type { PickPropsType } from './Pick';
 export { default as Reveal } from './Reveal';

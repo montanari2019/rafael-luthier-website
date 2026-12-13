@@ -105,3 +105,14 @@
     grid-column: 1 / -1;
   }
 }
+
+@media (max-width: 560px) {
+  .row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .strings {
+    width: 100%;
+  }
+}

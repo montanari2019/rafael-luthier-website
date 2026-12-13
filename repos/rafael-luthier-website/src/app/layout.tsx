@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import { Anton, Kaushan_Script, Montserrat } from 'next/font/google';
 
-import { SkipLink } from '~/components';
+import { LogoSprite, SkipLink } from '~/components';
 
 import './globals.css';
 
@@ -44,6 +44,7 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
       </head>
       <body>
         <SkipLink />
+        <LogoSprite />
         {children}
       </body>
     </html>

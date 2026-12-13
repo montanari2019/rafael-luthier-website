@@ -29,7 +29,7 @@ export default function Instruments() {
           ))}
         </Reveal>
         <Reveal as="p" className={styles.brands}>
-          Condor, Washburn, Giannini, GTR e Les Paul já passaram pela bancada.
+          Condor, Washburn, Giannini, GTR, Les Paul, Benson, Tagima e Fender já passaram pela bancada.
         </Reveal>
       </Container>
     </Section>

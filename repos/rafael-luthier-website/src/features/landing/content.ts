@@ -12,6 +12,14 @@ export const CONTACT = {
   city: 'Vilhena-RO',
 } as const;
 
+export const DEVELOPER = {
+  name: 'Ikaro Montanari',
+  whatsappUrl: 'https://wa.me/5569993569547',
+  whatsappLabel: '(69) 99356-9547',
+  instagramUrl: 'https://www.instagram.com/ikaro.montanari/',
+  instagramHandle: '@ikaro.montanari',
+} as const;
+
 export const NAV_LINKS: NavLinkType[] = [
   { label: 'Início', href: '#inicio' },
   { label: 'Serviços', href: '#diagnostico' },

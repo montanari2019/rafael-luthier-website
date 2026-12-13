@@ -57,3 +57,14 @@
   font-weight: var(--font-weight-semibold);
   opacity: 0.8;
 }
+
+@media (max-width: 560px) {
+  .actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .actions > a {
+    width: 100%;
+  }
+}

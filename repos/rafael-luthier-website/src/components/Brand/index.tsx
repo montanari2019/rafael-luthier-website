@@ -1,6 +1,4 @@
-import Image from 'next/image';
-
-import logoMark from '~/assets/logo-mark.webp';
+import Logo from '~/components/Logo';
 import classNames from '~/utils/classNames';
 
 import styles from './styles.module.css';
@@ -13,7 +11,7 @@ export type BrandPropsType = {
 export default function Brand({ className }: BrandPropsType) {
   return (
     <a className={classNames(styles.brand, className)} href="#inicio" aria-label="Rafael Oliveira Luthier, início">
-      <Image className={styles.logo} src={logoMark} alt="" width={50} height={50} />
+      <Logo className={styles.logo} />
       <span className={styles.wordmark}>
         <b className={styles.name}>Rafael Oliveira</b>
         <span className={styles.script}>Luthier</span>

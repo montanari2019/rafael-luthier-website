@@ -223,8 +223,18 @@
 }
 
 @media (max-width: 560px) {
+  .signals {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
   .signal {
+    width: 100%;
     font-size: 14.5px;
+  }
+
+  .statusButton {
+    width: 100%;
   }
 
   .service {
